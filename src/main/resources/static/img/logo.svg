@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#14b8a6" />
+    </linearGradient>
+  </defs>
+  <!-- Flask outline -->
+  <path stroke="url(#grad1)" d="M26 12 L38 12 M28 12 L28 24 L14 50 Q12 54 18 54 L46 54 Q52 54 50 50 L36 24 L36 12" />
+  <!-- Pulse line running through -->
+  <path stroke="url(#grad1)" d="M8 40 L22 40 L28 24 L36 52 L42 40 L56 40" stroke-width="3" />
+</svg>

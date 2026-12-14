@@ -1,0 +1,23 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.env
+.env.local
+src/main/resources/application-local.properties
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+
+# Local configuration and secrets
+.env.*
+!.env.example
+application-local.properties
+
+# Build output
+target/
+
+# Logs and temporary files
+*.log
